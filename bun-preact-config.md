@@ -1,4 +1,26 @@
 
+index.jsx
+```jsx
+/** @jsx h */
+import { h, Fragment } from "preact/compat"
+
+export default function(){
+
+  return (
+    <Fragment>
+     <div>
+       <label>Hello World!</label>
+     </div>
+    </Fragment>
+  )
+}
+
+```
+
+
+
+
+
 dev.js
 ```js
 import { render } from "preact-render-to-string"
@@ -14,7 +36,7 @@ return new response(html,{headers})
 ```
 
 
-
+package.json
 ```json
 {
   "scripts":{
