@@ -1,3 +1,42 @@
+# Bun API:
+
+https://github.com/oven-sh/bun#bunwrite--optimizing-io
+
+```js
+import { 
+file, 
+serve,
+write,
+hash,//?
+md5,//?
+} from "Bun"
+```
+
+```js
+import { __require as require } from "bun:wrap";
+```
+
+```js
+import { 
+Database 
+} from "bun:sqlite";
+```
+```js
+import { 
+dlopen, 
+FFIType, 
+suffix,
+CFunction,
+linkSymbols,
+ptr,
+toArrayBuffer,
+
+} from "bun:ffi";
+```
+
+
+
+
 # Bun Runtime
  The Bun http serve is base on nodejs and web kit that similar to browser api format from mozilla developer api.
 
