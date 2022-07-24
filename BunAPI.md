@@ -1,10 +1,21 @@
 # Bun Runtime
- The http serve is base on browser api format from mozilla developer api. The code is simplified for match like browser api. 
+ The Bun http serve is base on nodejs and web kit that similar to browser api format from mozilla developer api.
 
- When handle page some of the page content type must be set. Due to it plain text by default or file type download by default. As dev has some way to custom the output.
+ When handle address page content types must be set. Due to it plain text by default or file type download by default. As development mode has to set up the html document loading content. Example {"Content-Type":"text/html"}.
+
+```
+Browser Client > localhost address
+
+Bun Web Server > request
+- type of request data filter out url type method
+- Process (request, content, headers)
+- return to response (content, header, status)
+
+Browser get the content and the header format data.
+```
 
 # Bun runtime http server:
- How does bun work. It been coded to act like fetch function by web api browser format. To keep it simple. When the user request access to web site. By default it send out the headers and contents from your client data to the server.
+ How does bun work. There are helper functions call for basic developer code access to develop. It been coded to act like fetch function by web api browser format. To keep it simple. When the user request access to web site. By default it send out the headers and contents from your client data to the server.
 
 It will process information by example default page data request and response to sending data to user browser client by html format if set.
 
