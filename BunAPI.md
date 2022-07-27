@@ -13,6 +13,8 @@ import path,{} from "node:path"
 import crypto,{ randomUUID } from 'crypto';
 import crypto,{ randomUUID } from 'node:crypto';
 ```
+https://developer.mozilla.org/en-US/docs/Web/API/Crypto
+
 Note some functions are not added.
 ```js
 fs.watch()//not add
