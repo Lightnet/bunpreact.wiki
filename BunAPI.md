@@ -58,7 +58,9 @@ toArrayBuffer,
 ```
 
 # Bun Runtime
- The Bun http server is base on mozilla developer api or web kit format for browser api. By using the browser api format for fetch function standard api for web server to keep it simple. As well some pros and cons depend on the coding. Due to it plain text by default or file type download by default for server when access url page. As development mode has to set up the html document loading content. Example {"Content-Type":"text/html"}.
+ The Bun http server is base on mozilla developer API or web kit format for browser API and Node API. By using the browser api format for fetch function standard api for web server to keep it simple. As well some pros and cons depend on the coding. Due to it plain text by default or file type download by default for server when access url page. As development mode has to set up the html document loading content. Example {"Content-Type":"text/html"}.
+
+Note not all browser support some api functions.
 
 ## List:
 - https://developer.mozilla.org/en-US/docs/Web/API/Request
