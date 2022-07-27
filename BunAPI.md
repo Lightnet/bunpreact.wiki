@@ -23,9 +23,6 @@ import child_process from "child_process" // null
 Not added current version 0.1.4
 
 
-
-
-
 https://github.com/oven-sh/bun#bunwrite--optimizing-io
 
 ```js
@@ -60,13 +57,13 @@ toArrayBuffer,
 } from "bun:ffi";
 ```
 
-
-
-
 # Bun Runtime
- The Bun http serve is base on nodejs and web kit that similar to browser api format from mozilla developer api.
+ The Bun http server is base on mozilla developer api or web kit format for browser api. By using the browser api format for fetch function standard api for web server to keep it simple. As well some pros and cons depend on the coding. Due to it plain text by default or file type download by default for server when access url page. As development mode has to set up the html document loading content. Example {"Content-Type":"text/html"}.
 
- When handle address page content types must be set. Due to it plain text by default or file type download by default. As development mode has to set up the html document loading content. Example {"Content-Type":"text/html"}.
+## List:
+- https://developer.mozilla.org/en-US/docs/Web/API/Request
+- https://developer.mozilla.org/en-US/docs/Web/API/Headers
+- https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API
 
 ```
 Browser Client > localhost address
@@ -79,19 +76,7 @@ Bun Web Server > request
 Browser get the content and the header format data.
 ```
 
-# Bun runtime http server:
- How does bun work. There are helper functions call for basic developer code access to develop. It been coded to act like fetch function by web api browser format. To keep it simple. When the user request access to web site. By default it send out the headers and contents from your client data to the server.
-
-It will process information by example default page data request and response to sending data to user browser client by html format if set.
-
-
-
-## List:
-https://developer.mozilla.org/en-US/docs/Web/API/Request
-https://developer.mozilla.org/en-US/docs/Web/API/Headers
-
 ## http Serve
-
 ```js
 export default {
   port: 3000,
@@ -101,7 +86,6 @@ export default {
 };
 ```
 
-https://developer.mozilla.org/en-US/docs/Web/API/Headers
 ```js
 const blob = Bun.file("input.txt");
 const headers = new Headers();
@@ -114,12 +98,9 @@ return new Response(blob,{headers} )//by default it download file need to set co
 export default {
   port: 3000,
   fetch(request: Request) {
-
     const blob = Bun.file("input.txt");
-
     const headers = new Headers();
     headers.append('Content-Type', 'text/html');
-    
     return new Response(blob,{headers} )//by default it download file need to set content type
   },
 };
