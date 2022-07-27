@@ -1,5 +1,29 @@
 # Bun API:
 
+```js
+import {} from "bun"
+import { Database } from "bun:sqlite";
+import {} from "bun:ffi";
+import { __require as require } from "bun:wrap";
+```
+Node API
+```js
+import fs,{} from "node:fs"
+import path,{} from "node:path"
+import crypto,{ randomUUID } from 'crypto';
+import crypto,{ randomUUID } from 'node:crypto';
+```
+Note some functions are not added.
+```js
+fs.watch()//not add
+import child_process from "child_process" // null
+```
+Not added current version 0.1.4
+
+
+
+
+
 https://github.com/oven-sh/bun#bunwrite--optimizing-io
 
 ```js
