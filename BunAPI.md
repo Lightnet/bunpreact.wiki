@@ -107,3 +107,12 @@ export default {
   },
 };
 ```
+# Bun Src API
+- https://github.com/oven-sh/bun/blob/main/bench/cat/bun.js
+- https://github.com/oven-sh/bun/blob/main/bench/ffi/bun.js
+- https://github.com/oven-sh/bun/blob/main/bench/gzip/bun.js
+- https://github.com/oven-sh/bun/blob/main/bench/copyfile/bun.js
+- https://github.com/oven-sh/bun/blob/main/bench/cat/bun.js
+- 
+- 
+- 
