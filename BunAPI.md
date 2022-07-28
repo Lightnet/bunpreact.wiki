@@ -89,6 +89,24 @@ export default {
 ```
 
 ```js
+export default {
+  port: 3000,
+  fetch(request: Request) {
+    return new Response("Hello World");
+  },
+  // this is called when fetch() throws or rejects
+  //   error(err: Error) {
+  //   },
+  // this boolean enables the bun's default error handler
+  // sometime after the initial release, it will auto reload as well
+  development: process.env.NODE_ENV !== "production",
+  //hostname: "localhost", // defaults to 0.0.0.0
+};
+```
+Can be found in https://github.com/oven-sh/bun/blob/main/examples/html-rewriter.ts
+
+
+```js
 const blob = Bun.file("input.txt");
 const headers = new Headers();
 headers.append('Content-Type', 'text/html');
